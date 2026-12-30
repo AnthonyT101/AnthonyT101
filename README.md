@@ -1,11 +1,10 @@
 ```bash
-┌─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
-| root@sysadmin:~$ ./initialize_profile.sh                                                                                        |
-| [ OK ] Infrastructure services initialized                                                                                      |
-| [ OK ] Automation modules loaded                                                                                                |
-| [ OK ] Security protocols enabled                                                                                               |
-| Welcome to my GitHub.                                                                                                           |
-└─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────────────────────┐
+| root@sysadmin:~$ ./initialize_profile.sh                                                     |
+| [ OK ] Infrastructure services initialized                                                   |
+| [ OK ] Automation modules loaded                                                             |
+| [ OK ] Security protocols enabled                                                            |
+└──────────────────────────────────────────────────────────────────────────────────────────────┘
 ```
  
 <h1 align="center">Hi, I'm Anthony Bracero</h1>
