@@ -78,7 +78,7 @@ I'm focused on expanding my networking and infrastructure engineering skills thr
 
 | Project | Description | Technologies |
 |---|---|---|
-| [Network+ Study & Labs](YOUR-REPO-LINK) | Networking concepts, subnetting, Packet Tracer labs, and troubleshooting exercises. | Networking, Cisco Packet Tracer |
+| [Network+ Study & Labs](https://github.com/AnthonyT101/network-plus) | Networking concepts, subnetting, Packet Tracer labs, and troubleshooting exercises. | Networking, Cisco Packet Tracer |
 | [Windows Server Health Monitor](YOUR-REPO-LINK) | PowerShell-based server health monitoring and reporting. | PowerShell, Windows Server |
 | [Infrastructure Automation](YOUR-REPO-LINK) | Scripts and tools for automating common administration tasks. | PowerShell, Python |
 | [Vulnerability Management](YOUR-REPO-LINK) | Lab demonstrating vulnerability tracking, prioritization, and remediation workflows. | Python, PowerShell |
